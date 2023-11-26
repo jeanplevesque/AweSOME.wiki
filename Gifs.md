@@ -1,0 +1,5 @@
+![AweSOME Spell 1](https://github.com/jeanplevesque/AweSOME/assets/39710855/cdfbb932-f687-4519-9442-7b644735b890)
+![AweSOME Spell 2](https://github.com/jeanplevesque/AweSOME/assets/39710855/cb35bd03-b81e-4e24-a205-7bc3df4be26a)
+![AweSOME Spell 3](https://github.com/jeanplevesque/AweSOME/assets/39710855/64127ff7-4367-4cec-a916-1006585527ed)
+![AweSOME Spell 4](https://github.com/jeanplevesque/AweSOME/assets/39710855/e63a0d49-4637-41dd-a4d0-c433058201a7)
+![AweSOME Destruction](https://github.com/jeanplevesque/AweSOME/assets/39710855/7edb2e9e-e6a9-4e4e-8b18-a792622761fa)
